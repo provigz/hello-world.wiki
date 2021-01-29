@@ -1,1 +1,1 @@
-### Източник: https://bg.lipsum.com/
+**Source:** https://www.lipsum.com/
